@@ -86,6 +86,7 @@ Neither one reports a `paths` alias or a decorator, so run your tests with `node
 - The `open` apps hold only `.js` imports and parameter properties, and the `plain` apps hold neither.
 - Each probe fails on plain Node, and tsx runs all but one.
 - `tsc` misses three of the probes, and Biome catches one of those.
+- tsx drops the decorator metadata that dependency injection reads, and ts-node emits it.
 - The `plain` apps' own suites pass on ts-node, tsx, Node 24 and Node 26.
 
 ## Limits

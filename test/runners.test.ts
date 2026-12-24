@@ -107,3 +107,14 @@ test("the recommended tsconfig flags open3's parameter properties and none of it
   assert.ok(codes.every((c) => c === 'error TS1294'));
   assert.ok(kinds['.js import'] > 0);
 });
+
+test('tsx drops the decorator metadata that dependency injection reads, and ts-node emits it', () => {
+  const run = (bin: string, args: string[]) =>
+    spawnSync(process.execPath, [join(root, 'node_modules', bin), ...args, 'main.ts'], {
+      cwd: join(root, 'probes/metadata'),
+      encoding: 'utf8',
+    }).stdout.trim();
+  const compiler = join(root, 'node_modules/@typescript/typescript6');
+  assert.equal(run('ts-node/dist/bin.js', ['--compiler', compiler]), '[ [class Database] ]');
+  assert.equal(run('tsx/dist/cli.mjs', []), 'undefined');
+});

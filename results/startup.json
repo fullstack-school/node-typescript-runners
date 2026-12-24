@@ -1,82 +1,96 @@
 {
-  "rounds": 3,
+  "rounds": 15,
   "results": [
     {
       "app": "migrated",
       "runner": "ts-node",
-      "ms": 1652,
-      "min": 1634,
-      "max": 1683
+      "ms": 1225,
+      "min": 1188,
+      "max": 1271
     },
     {
       "app": "migrated",
       "runner": "ts-node, transpileOnly",
-      "ms": 624,
-      "min": 618,
-      "max": 640
+      "ms": 426,
+      "min": 418,
+      "max": 445
     },
     {
       "app": "migrated",
       "runner": "tsx",
-      "ms": 421,
-      "min": 415,
-      "max": 421
+      "ms": 335,
+      "min": 327,
+      "max": 342
+    },
+    {
+      "app": "migrated",
+      "runner": "node --import tsx",
+      "ms": 297,
+      "min": 289,
+      "max": 311
     },
     {
       "app": "migrated",
       "runner": "Node 24",
-      "ms": 258,
-      "min": 256,
-      "max": 259
+      "ms": 189,
+      "min": 178,
+      "max": 197
     },
     {
       "app": "migrated",
       "runner": "Node 26",
-      "ms": 241,
-      "min": 237,
-      "max": 243
+      "ms": 172,
+      "min": 168,
+      "max": 187
     },
     {
       "app": "migrated",
       "runner": "compiled JS, Node 24",
-      "ms": 214,
-      "min": 210,
-      "max": 216
+      "ms": 136,
+      "min": 129,
+      "max": 140
     },
     {
       "app": "plain1",
       "runner": "ts-node",
-      "ms": 2168,
-      "min": 2142,
-      "max": 2179
+      "ms": 1624,
+      "min": 1610,
+      "max": 1641
     },
     {
       "app": "plain1",
       "runner": "ts-node, transpileOnly",
-      "ms": 641,
-      "min": 626,
-      "max": 655
+      "ms": 431,
+      "min": 423,
+      "max": 442
     },
     {
       "app": "plain1",
       "runner": "tsx",
-      "ms": 417,
-      "min": 405,
-      "max": 426
+      "ms": 329,
+      "min": 324,
+      "max": 344
+    },
+    {
+      "app": "plain1",
+      "runner": "node --import tsx",
+      "ms": 299,
+      "min": 290,
+      "max": 308
     },
     {
       "app": "plain1",
       "runner": "Node 24",
-      "ms": 254,
-      "min": 254,
-      "max": 269
+      "ms": 184,
+      "min": 179,
+      "max": 194
     },
     {
       "app": "plain1",
       "runner": "Node 26",
-      "ms": 238,
-      "min": 237,
-      "max": 239
+      "ms": 169,
+      "min": 160,
+      "max": 178
     }
   ]
 }

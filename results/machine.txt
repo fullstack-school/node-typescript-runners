@@ -1,0 +1,6 @@
+CPU(s):                                  4
+Model name:                              Intel(R) Xeon(R) 6975P-C
+v24.22.3
+v26.15.1
+image 20261129.29.1
+17.12 (Debian 17.12-1.pgdg13+1)

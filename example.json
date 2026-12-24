@@ -3,8 +3,21 @@
   "title": "tsx vs ts-node: only one still runs on TypeScript 7",
   "article": "https://fullstack.school/tsx-vs-ts-node/",
   "measured": {
-    "on": "",
-    "items": []
+    "on": "24 Dec 2026 · GitHub ubuntu-24.04 (image 20261129.29.1), Intel Xeon 6975P-C, 4 vCPU · Node 24.22.3 and 26.15.1 · ts-node 10.9.2 on TypeScript 6, tsx 4.23.16 · apps by Claude Code 2.1.358, Opus 5.6",
+    "items": [
+      {
+        "value": "189 ms",
+        "label": "for plain Node 24 to start the API, against 335 ms with tsx and 1,225 ms with ts-node checking types; median of 15"
+      },
+      {
+        "value": "60 to 64",
+        "label": "lines plain Node refuses in each of three APIs Claude Code wrote with no runner named in the prompt"
+      },
+      {
+        "value": "0",
+        "label": "such lines in each of three more, after the prompt said the project runs on plain Node 24"
+      }
+    ]
   },
   "tryInXano": false,
   "proves": "One Express and Postgres API started with ts-node, tsx and plain Node, with every line plain Node refuses counted in six agent-written versions."
