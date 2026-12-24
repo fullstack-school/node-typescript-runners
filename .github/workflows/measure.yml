@@ -1,6 +1,9 @@
 # The numbers the article quotes: each start and each suite, one at a time, on one GitHub-hosted runner.
 name: measure
 on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'scripts/**', 'apps/**', '.github/workflows/measure.yml']
   workflow_dispatch:
 jobs:
   measure:

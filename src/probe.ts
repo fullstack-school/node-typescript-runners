@@ -5,6 +5,7 @@ import { node26, root } from './runners.ts';
 
 export const constructs = [
   'enum',
+  'const-enum',
   'param-property',
   'namespace',
   'angle-cast',

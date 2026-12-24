@@ -46,14 +46,23 @@ Set `DATABASE_URL` to use your own Postgres for the suites instead of the embedd
 Copy these into a project that runs on plain Node. `tsc` reports enums, parameter properties, namespaces and missing
 `import type`:
 
-<!-- include: apps/migrated/tsconfig.json -->
 ```json
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "nodenext",
+    "noEmit": true,
+    "rewriteRelativeImportExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+  }
+}
 ```
 
 Biome reports `.js` and extensionless import paths, and `npx biome lint --write` rewrites them to `.ts`:
 
-<!-- include: apps/migrated/biome.json -->
 ```json
+{ "linter": { "rules": { "correctness": { "useImportExtensions": "error" } } } }
 ```
 
 Neither one reports a `paths` alias or a decorator, so run your tests with `node --test` too.
