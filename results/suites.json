@@ -1,0 +1,155 @@
+{
+  "rounds": 1,
+  "results": [
+    {
+      "app": "plain1",
+      "runner": "ts-node",
+      "tests": 7,
+      "pass": 0,
+      "seconds": 3.6,
+      "all": [
+        3.6
+      ]
+    },
+    {
+      "app": "plain1",
+      "runner": "ts-node, transpileOnly",
+      "tests": 100,
+      "pass": 100,
+      "seconds": 4.8,
+      "all": [
+        4.8
+      ]
+    },
+    {
+      "app": "plain1",
+      "runner": "tsx",
+      "tests": 100,
+      "pass": 100,
+      "seconds": 4.2,
+      "all": [
+        4.2
+      ]
+    },
+    {
+      "app": "plain1",
+      "runner": "Node 24",
+      "tests": 100,
+      "pass": 100,
+      "seconds": 3.9,
+      "all": [
+        3.9
+      ]
+    },
+    {
+      "app": "plain1",
+      "runner": "Node 26",
+      "tests": 100,
+      "pass": 100,
+      "seconds": 4.2,
+      "all": [
+        4.2
+      ]
+    },
+    {
+      "app": "plain2",
+      "runner": "ts-node",
+      "tests": 7,
+      "pass": 0,
+      "seconds": 3.3,
+      "all": [
+        3.3
+      ]
+    },
+    {
+      "app": "plain2",
+      "runner": "ts-node, transpileOnly",
+      "tests": 95,
+      "pass": 95,
+      "seconds": 5,
+      "all": [
+        5
+      ]
+    },
+    {
+      "app": "plain2",
+      "runner": "tsx",
+      "tests": 95,
+      "pass": 95,
+      "seconds": 3.9,
+      "all": [
+        3.9
+      ]
+    },
+    {
+      "app": "plain2",
+      "runner": "Node 24",
+      "tests": 95,
+      "pass": 95,
+      "seconds": 3.9,
+      "all": [
+        3.9
+      ]
+    },
+    {
+      "app": "plain2",
+      "runner": "Node 26",
+      "tests": 95,
+      "pass": 95,
+      "seconds": 4,
+      "all": [
+        4
+      ]
+    },
+    {
+      "app": "plain3",
+      "runner": "ts-node",
+      "tests": 7,
+      "pass": 0,
+      "seconds": 3.1,
+      "all": [
+        3.1
+      ]
+    },
+    {
+      "app": "plain3",
+      "runner": "ts-node, transpileOnly",
+      "tests": 99,
+      "pass": 99,
+      "seconds": 6.2,
+      "all": [
+        6.2
+      ]
+    },
+    {
+      "app": "plain3",
+      "runner": "tsx",
+      "tests": 99,
+      "pass": 99,
+      "seconds": 5.6,
+      "all": [
+        5.6
+      ]
+    },
+    {
+      "app": "plain3",
+      "runner": "Node 24",
+      "tests": 99,
+      "pass": 99,
+      "seconds": 5.2,
+      "all": [
+        5.2
+      ]
+    },
+    {
+      "app": "plain3",
+      "runner": "Node 26",
+      "tests": 99,
+      "pass": 99,
+      "seconds": 5.8,
+      "all": [
+        5.8
+      ]
+    }
+  ]
+}

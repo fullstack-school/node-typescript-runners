@@ -1,0 +1,9 @@
+{
+  "root": true,
+  "linter": {
+    "rules": {
+      "preset": "none",
+      "correctness": { "useImportExtensions": "error" }
+    }
+  }
+}

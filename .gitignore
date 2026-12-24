@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.tools/
+.env
+.DS_Store
+.kit/

@@ -1,0 +1,82 @@
+{
+  "rounds": 3,
+  "results": [
+    {
+      "app": "migrated",
+      "runner": "ts-node",
+      "ms": 1652,
+      "min": 1634,
+      "max": 1683
+    },
+    {
+      "app": "migrated",
+      "runner": "ts-node, transpileOnly",
+      "ms": 624,
+      "min": 618,
+      "max": 640
+    },
+    {
+      "app": "migrated",
+      "runner": "tsx",
+      "ms": 421,
+      "min": 415,
+      "max": 421
+    },
+    {
+      "app": "migrated",
+      "runner": "Node 24",
+      "ms": 258,
+      "min": 256,
+      "max": 259
+    },
+    {
+      "app": "migrated",
+      "runner": "Node 26",
+      "ms": 241,
+      "min": 237,
+      "max": 243
+    },
+    {
+      "app": "migrated",
+      "runner": "compiled JS, Node 24",
+      "ms": 214,
+      "min": 210,
+      "max": 216
+    },
+    {
+      "app": "plain1",
+      "runner": "ts-node",
+      "ms": 2168,
+      "min": 2142,
+      "max": 2179
+    },
+    {
+      "app": "plain1",
+      "runner": "ts-node, transpileOnly",
+      "ms": 641,
+      "min": 626,
+      "max": 655
+    },
+    {
+      "app": "plain1",
+      "runner": "tsx",
+      "ms": 417,
+      "min": 405,
+      "max": 426
+    },
+    {
+      "app": "plain1",
+      "runner": "Node 24",
+      "ms": 254,
+      "min": 254,
+      "max": 269
+    },
+    {
+      "app": "plain1",
+      "runner": "Node 26",
+      "ms": 238,
+      "min": 237,
+      "max": 239
+    }
+  ]
+}

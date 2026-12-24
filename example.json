@@ -1,0 +1,11 @@
+{
+  "name": "node-typescript-runners",
+  "title": "tsx vs ts-node: only one still runs on TypeScript 7",
+  "article": "https://fullstack.school/tsx-vs-ts-node/",
+  "measured": {
+    "on": "",
+    "items": []
+  },
+  "tryInXano": false,
+  "proves": "One Express and Postgres API started with ts-node, tsx and plain Node, with every line plain Node refuses counted in six agent-written versions."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "node-typescript-runners",
+  "private": true,
+  "type": "module",
+  "description": "One TypeScript API started and tested with ts-node, tsx and plain Node, and every line plain Node refuses to run.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install.ts",
+    "test": "node --test test/*.test.ts",
+    "count": "node scripts/count.ts",
+    "probes": "node scripts/probes.ts",
+    "startup": "node scripts/startup.ts",
+    "suites": "node scripts/suites.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "@typescript/typescript6": "6.0.2",
+    "embedded-postgres": "18.7.0-beta.19",
+    "pg": "8.23.1",
+    "ts-node": "10.9.2",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "linter": {
+    "rules": {
+      "preset": "none",
+      "correctness": {
+        "useImportExtensions": "error"
+      }
+    }
+  },
+  "formatter": {
+    "enabled": false
+  },
+  "assist": {
+    "enabled": false
+  }
+}
