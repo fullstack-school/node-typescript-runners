@@ -7,14 +7,14 @@ Starts one Express and Postgres API with ts-node, tsx and plain Node, and counts
 <!-- run -->
 ```console
 $ npm run -s count
-app                      lines          .js import  parameter property                enum               total
-open1                     1419                  50                  10                   0                  60
-open2                     1521                  51                   9                   0                  60
-open3                     1508                  53                  11                   0                  64
-plain1                    1527                   0                   0                   0                   0
-plain2                    1557                   0                   0                   0                   0
-plain3                    1704                   0                   0                   0                   0
-migrated                  1539                   0                   0                   0                   0
+app            lines  .js import  param prop        enum       total
+open1           1419          50          10           0          60
+open2           1521          51           9           0          60
+open3           1508          53          11           0          64
+plain1          1527           0           0           0           0
+plain2          1557           0           0           0           0
+plain3          1704           0           0           0           0
+migrated        1539           0           0           0           0
 ```
 
 ## What it shows
