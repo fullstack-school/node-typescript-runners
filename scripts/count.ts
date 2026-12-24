@@ -3,7 +3,7 @@ import { count } from '../src/count.ts';
 import { root } from '../src/runners.ts';
 
 const row = (cells: (string | number)[]) =>
-  console.log(cells.map((c, i) => (i ? String(c).padStart(12) : String(c).padEnd(8))).join(''));
+  console.log(cells.map((c, i) => (i ? String(c).padStart(11) : String(c).padEnd(8))).join(''));
 
 row(['app', 'lines', '.js import', 'param prop', 'enum', 'total']);
 for (const app of ['open1', 'open2', 'open3', 'plain1', 'plain2', 'plain3', 'migrated']) {
